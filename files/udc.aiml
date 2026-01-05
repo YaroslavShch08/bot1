@@ -1,7 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<aiml>
+<aiml version="1.0.1">
+  
+  <!-- 1963: Please Please Me -->
+  <category>
+    <pattern>1963</pattern>
+    <template>В 1963 вышел альбом "Please Please Me" - дебютный альбом The Beatles. Содержит хиты "Love Me Do", "Please Please Me" и "P.S. I Love You". Стал №1 в UK 6 месяцев!</template>
+  </category>
+
+  <!-- 1965: Help! и Rubber Soul -->
+  <category>
+    <pattern>1965</pattern>
+    <template>В 1965 вышли два альбома: "Help!" (саундтрек к фильму, хиты "Help!", "Ticket to Ride") и "Rubber Soul" (фолк-рок поворот, "Norwegian Wood", "Michelle"). Классика!</template>
+  </category>
+
+  <!-- 1966: Revolver -->
+  <category>
+    <pattern>1966</pattern>
+    <template>В 1966 вышел "Revolver" - революционный альбом. Впервые использовали студийные эффекты, ситар ("Love You To"), обратную запись ("Tomorrow Never Knows"). Шедевр!</template>
+  </category>
+
+  <!-- 1967: Sgt. Pepper's Lonely Hearts Club Band -->
+  <category>
+    <pattern>1967</pattern>
+    <template>1967 подарил легендарный "Sgt. Pepper's Lonely Hearts Club Band" - лучший альбом всех времен по версии Rolling Stone. "Lucy in the Sky with Diamonds", "A Day in the Life". Концептуальный шедевр!</template>
+  </category>
+
+  <!-- 1968: The Beatles (White Album) -->
+  <category>
+    <pattern>1968</pattern>
+    <template>В 1968 вышел двойной альбом "The Beatles" (White Album). 30 треков: "While My Guitar Gently Weeps", "Blackbird", "Revolution 9". Самый разнообразный альбом группы.</template>
+  </category>
+
+  <!-- 1969: Abbey Road и Let It Be -->
+  <category>
+    <pattern>1969</pattern>
+    <template>1969 - два шедевра: "Abbey Road" (знаменитый медли конца, "Come Together", "Something") и "Let It Be" ("Let It Be", "The Long and Winding Road"). Прощальные альбомы!</template>
+  </category>
+
+  <!-- Другие годы -->
+  <category>
+    <pattern>1960</pattern>
+    <template>В 1960 году альбомов The Beatles не выходило. Группа только формировалась!</template>
+  </category>
+
+  <category>
+    <pattern>1961</pattern>
+    <template>В 1961 году альбомов The Beatles не выходило. Они играли в клубах Гамбурга.</template>
+  </category>
+
+  <category>
+    <pattern>1962</pattern>
+    <template>В 1962 вышел сингл "Love Me Do", но полноценного альбома еще не было.</template>
+  </category>
+
+  <category>
+    <pattern>1970</pattern>
+    <template>В 1970 The Beatles распались, альбом "Let It Be" (записан раньше) вышел официально.</template>
+  </category>
+
+  <!-- Универсальный ответ для неизвестных годов -->
   <category>
     <pattern>*</pattern>
-    <template>I have no answer for that.</template>
+    <template>Введи год в формате 1963, 1965, 1967 и т.д., чтобы узнать об альбомах The Beatles!</template>
   </category>
+
 </aiml>
